@@ -6,7 +6,7 @@ and cvc5.
 
 A PDF version of the specification is available at
 
-> https://verit.gitlabpages.uliege.be/alethe/specification.pdf
+> https://alethe-proofs.github.io/specification.pdf
 
 Right now the specification is speculative: rather than being cast
 in stone, it will improve as solvers, proof reconstructions, and
